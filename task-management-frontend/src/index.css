@@ -1,0 +1,344 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+/* ==============================
+   GLOBAL SETTINGS
+============================== */
+
+:root {
+  font-family: "DM Sans", Arial, sans-serif;
+  color: #26243b;
+  background: #f7f7fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f7f7fc;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ==============================
+   MAIN LAYOUT
+============================== */
+
+.page-shell {
+  display: flex;
+  min-height: 100vh;
+  background: #f7f7fc;
+}
+
+.main-area {
+  flex: 1;
+  min-width: 0;
+  padding: 28px 34px;
+  overflow-x: hidden;
+}
+
+/* ==============================
+   TOP NAVBAR
+============================== */
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 34px;
+}
+
+.topbar h2 {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 700;
+  color: #26243b;
+}
+
+.topbar p {
+  color: #9290a6;
+  margin: 5px 0 0;
+  font-size: 13px;
+}
+
+/* ==============================
+   PROFILE CHIP
+============================== */
+
+.profile-chip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #ffffff;
+  padding: 8px 13px 8px 8px;
+  border: 1px solid #eeedf5;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #ffffff;
+  background: linear-gradient(135deg, #9b8cff, #6656dc);
+  font-weight: 800;
+}
+
+/* ==============================
+   PAGE HEADINGS
+============================== */
+
+.page-title {
+  margin: 0;
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+  color: #26243b;
+}
+
+.page-subtitle {
+  margin: 8px 0 25px;
+  color: #9290a6;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ==============================
+   BUTTONS
+============================== */
+
+.primary-btn {
+  border: 0;
+  border-radius: 10px;
+  background: #6c5ce7;
+  color: #ffffff;
+  padding: 12px 17px;
+  font-weight: 700;
+  box-shadow: 0 7px 16px #6c5ce72b;
+  transition: 0.2s ease;
+}
+
+.primary-btn:hover {
+  background: #5948d6;
+  transform: translateY(-1px);
+}
+
+.soft-btn {
+  border: 1px solid #e9e7f2;
+  background: #ffffff;
+  color: #5d5877;
+  border-radius: 9px;
+  padding: 10px 13px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.soft-btn:hover {
+  background: #f1efff;
+  border-color: #d8d2ff;
+}
+
+/* ==============================
+   TEXT COLORS
+============================== */
+
+.muted {
+  color: #9290a6;
+}
+
+.text-purple {
+  color: #6c5ce7;
+}
+
+.text-success {
+  color: #20a779;
+}
+
+.text-danger {
+  color: #e05260;
+}
+
+/* ==============================
+   COMMON CARDS
+============================== */
+
+.card {
+  background: #ffffff;
+  border: 1px solid #eeedf5;
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: 0 4px 18px rgba(40, 35, 90, 0.03);
+}
+
+/* ==============================
+   FORM ELEMENTS
+============================== */
+
+input,
+select,
+textarea {
+  width: 100%;
+  outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #8b7cf6;
+  box-shadow: 0 0 0 3px rgba(108, 92, 231, 0.1);
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* ==============================
+   TABLES
+============================== */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #f0eff5;
+}
+
+th {
+  color: #9290a6;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* ==============================
+   SCROLLBAR
+============================== */
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f7f7fc;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d8d4ed;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #aaa1df;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 1024px) {
+  .main-area {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 760px) {
+  .page-shell {
+    display: block;
+  }
+
+  .main-area {
+    padding: 22px 16px;
+  }
+
+  .topbar {
+    margin-bottom: 25px;
+  }
+
+  .page-title {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .main-area {
+    padding: 18px 12px;
+  }
+
+  .topbar {
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  .topbar h2 {
+    font-size: 18px;
+  }
+
+  .page-title {
+    font-size: 22px;
+  }
+
+  .page-subtitle {
+    font-size: 13px;
+  }
+
+  .profile-chip {
+    padding: 6px 10px 6px 6px;
+  }
+
+  .primary-btn,
+  .soft-btn {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .card {
+    padding: 16px;
+  }
+
+  th,
+  td {
+    padding: 10px;
+    font-size: 12px;
+  }
+}
